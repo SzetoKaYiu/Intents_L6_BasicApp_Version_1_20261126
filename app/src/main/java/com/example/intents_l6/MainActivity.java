@@ -25,7 +25,7 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
-
+//Version 1.1 test
         // Intents: facilitates communication between different components of an app,
         //          as well as between different applications.
 
